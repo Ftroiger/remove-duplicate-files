@@ -1,0 +1,11 @@
+# Image Duplicate Finder - Dependencies
+# ======================================
+
+# Image processing
+Pillow>=10.0.0
+
+# Perceptual hashing for image similarity
+ImageHash>=4.3.1
+
+# Progress bar for better UX
+tqdm>=4.66.0
